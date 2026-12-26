@@ -1536,6 +1536,12 @@
       "url": "https://www.schemastore.org/bamboo-spec.json"
     },
     {
+      "name": "Battlegrounds Creation Format (BGCF)",
+      "description": "A designed machine: triangle geometry, materials, per-part transforms, components declaring what each part physically is, and the rigid bodies and joints describing what moves",
+      "fileMatch": ["*.bgcf.json"],
+      "url": "https://sicolistudios.com/format/schema/bgcf-v3.schema.json"
+    },
+    {
       "name": "BayesBoard",
       "description": "BayesBoard decision board (hypotheses, evidence, typed edges and likelihood ratios)",
       "fileMatch": ["*.bayesboard.json"],
